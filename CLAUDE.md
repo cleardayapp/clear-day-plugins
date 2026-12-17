@@ -13,6 +13,7 @@ Public repo for the `clear-day-for-directors` (`directors/`) and `clear-day-for-
 - American English. Say "the assistant". Refer to other apps by category, never brand. No pricing or promotional wording.
 - Never invent tool names or input fields. Use only the tool names a skill's task gives you and describe inputs generically.
 - Public repo: never commit secrets, internal hostnames, staging URLs, test-account emails, issue-tracker links or internal ticket chatter.
+- Never print a secret's value in output, and never commit `.env`.
 - Add a passing and a failing fixture test in `scripts/__tests__` for every new validator or lint rule.
 
 ## Commits and pull requests
