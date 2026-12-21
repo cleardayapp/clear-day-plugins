@@ -7,7 +7,6 @@ Skills for parents and guardians who use Clear Day Family. They work with the si
 - What's coming up for the family this week, with the email each plan came from.
 - What is on a child's school schedule today (specials, early dismissal, special days from your plans).
 - How a child's day is going, from the feeds, diapers and sleep you and your caregivers logged.
-- Add a reminder, or mark an item done. The assistant asks you before it changes anything.
 
 ## Connecting
 
@@ -15,4 +14,4 @@ Add the connector in your assistant's connector settings, then sign in with the 
 
 ## What is never available
 
-Photos, log notes, health or medical details, school records, and anything about another family. Nothing can be deleted, shared or sent through this connector.
+Photos, log notes, health or medical details, school records, and anything about another family. Nothing can be added, changed, deleted, shared or sent through this connector.

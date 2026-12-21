@@ -2,7 +2,7 @@
   "name": "clear-day-family",
   "displayName": "Clear Day Family",
   "version": "0.1.0",
-  "description": "Skills for a family signed in to Clear Day Family: see what's coming up, check a child's schedule for a day, see a child's day at a glance, and add a reminder or mark an item done.",
+  "description": "Skills for a family signed in to Clear Day Family: see what's coming up, check a child's schedule for a day and see a child's day at a glance.",
   "author": {
     "name": "Clear Day",
     "url": "https://useclearday.com"
@@ -14,7 +14,6 @@
   "keywords": [
     "family",
     "parents",
-    "reminders",
     "schedule"
   ]
 }

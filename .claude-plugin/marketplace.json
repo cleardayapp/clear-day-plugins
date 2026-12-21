@@ -21,7 +21,7 @@
     {
       "name": "clear-day-family",
       "source": "./family",
-      "description": "Skills for a family signed in to Clear Day Family: what's coming up, a child's schedule and day, reminders.",
+      "description": "Skills for a family signed in to Clear Day Family: what's coming up, a child's schedule and day.",
       "category": "productivity"
     }
   ]

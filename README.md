@@ -6,9 +6,9 @@ Three plugins that add Clear Day skills to an AI assistant: one for childcare di
 | --- | --- | --- | --- |
 | `directors/` | `clear-day-for-directors` | Childcare directors: enrollment inquiries, tours, open houses, the school website, notices and policies | `https://mcp.useclearday.com/mcp` |
 | `parents/` | `clear-day-for-parents` | Families: finding, viewing and comparing licensed child care providers, open tour times and tour requests | `https://mcp.useclearday.com/mcp/find` |
-| `family/` | `clear-day-family` | Families who use Clear Day Family: their own upcoming plans, a child's schedule and day, reminders | `https://mcp.useclearday.com/mcp/family` |
+| `family/` | `clear-day-family` | Families who use Clear Day Family: their own upcoming plans, a child's schedule and day | `https://mcp.useclearday.com/mcp/family` |
 
-The skills in this repo are instructions. The tools they call (listing leads, finding tour times, searching public childcare records and so on) come from each plugin's Clear Day connector, which the plugin registers for you. Every call to the Directors connector requires signing in with a Clear Day director or teacher account. The Parents plugin is for adults (parents and guardians) looking for child care, reads public records and needs no sign-in; its one write is a tour request, which makes Clear Day email the parent a confirmation link. The Family plugin signs in with the emailed code from Clear Day Family and reads only that family's own plans and logs; its writes add a reminder or mark an item done, after the parent confirms.
+The skills in this repo are instructions. The tools they call (listing leads, finding tour times, searching public childcare records and so on) come from each plugin's Clear Day connector, which the plugin registers for you. Every call to the Directors connector requires signing in with a Clear Day director or teacher account. The Parents plugin is for adults (parents and guardians) looking for child care, reads public records and needs no sign-in; its one write is a tour request, which makes Clear Day email the parent a confirmation link. The Family plugin signs in with the emailed code from Clear Day Family and reads only that family's own plans and logs; it changes nothing.
 
 ## Install in Claude Code
 
